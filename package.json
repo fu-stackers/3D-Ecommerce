@@ -1,0 +1,21 @@
+{
+  "name": "nike-runway-try-the-look",
+  "version": "1.0.0",
+  "description": "Exact standalone recreation of the Nike Runway 'Try the Look.' outfit carousel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": [
+    "shopify",
+    "runway",
+    "nike",
+    "carousel",
+    "3d",
+    "streetwear",
+    "outfit"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
